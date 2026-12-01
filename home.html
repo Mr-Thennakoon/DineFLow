@@ -3,162 +3,192 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DineFlow — delicious meals, fresh ingredients and a cozy dining experience.">
-  <title>DineFlow</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="common.css">
+  <title>Document</title>
   <link rel="stylesheet" href="home.css">
-  <script src="home.js" defer></script>
+
 </head>
 <body>
-  <header class="site-header">
-    <div class="nav-wrap container">
-      <a class="brand" href="#home" aria-label="DineFlow home"><span class="brand-icon">♜</span><span>DineFlow</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a class="active" href="#home">Home</a>
-        <a href="#menu">Menu</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <a href="#reservation">Reservations</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
-        <button class="icon-btn" aria-label="Notifications">♧</button>
-        <a class="signin" href="#contact"><span>♙</span> Sign In</a>
-        <button class="cart-button" aria-label="Shopping cart">🛒<span class="cart-count">0</span></button>
-        <a class="button button-small" href="#menu">Order Now</a>
-      </div>
+
+<!-- ==================== HEADER / NAVIGATION ==================== -->
+<header class="site-header" id="home">
+  <div class="nav-wrap container">
+    <a class="brand" href="#home" aria-label="DineFlow home">
+      <span class="brand-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f7c46c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+        </svg>
+      </span>
+      <span>Dine<span style="color:red;">Flow</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#reservation">Reservations</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
+      <a class="signin" href="#contact">Sign In</a>
+      <button class="cart-button" aria-label="Shopping cart">
+        🛒<span class="cart-count">0</span>
+      </button>
+      <a class="button button-small" href="#menu">Order Now</a>
     </div>
-    <div class="search-panel container"><input id="menu-search" type="search" placeholder="Search dishes..." aria-label="Search dishes"></div>
-  </header>
+  </div>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-overlay"></div>
-      <div class="container hero-content">
-        <h1>Dine, Order,<br>Repeat!</h1>
-        <p>Experience delicious meals, fresh ingredients and a cozy<br class="desktop-break"> atmosphere at DineFlow.</p>
-        <div class="hero-buttons">
-          <a class="button" href="#menu">🛒 &nbsp;Order Online</a>
-          <a class="button button-outline" href="#reservation">▣ &nbsp;Reserve a Table</a>
+  <div class="search-panel container">
+    <input
+      id="menu-search"
+      type="search"
+      placeholder="Search dishes..."
+      aria-label="Search dishes"
+    >
+  </div>
+</header>
+
+ <div class="image1-containt">
+        <img class="image1" src="WhatsApp Image 2026-11-30 at 11.26.20 AM.jpeg">
+        <div class="image1-text">
+            <span id="welcome">Welcome to<br>Dine Flow!</span>
+            <p>Experience delicious meals and a cozy dining atmosphere.</p>
+            <div class="image1-button">
+                <a href="#menu" class="btn-primary">Order Now</a>
+                <a href="#about" class="btn-secondary">Explore</a>
+            </div>
         </div>
-      </div>
-    </section>
-
-    <section class="benefits" aria-label="Our benefits">
-      <div class="container benefit-grid">
-        <div>♜ <span>Authentic Flavors</span></div>
-        <div>♧ <span>Fresh Ingredients</span></div>
-        <div>♧ <span>Quick Service</span></div>
-        <div>♙ <span>Loved by Customers</span></div>
-      </div>
-    </section>
-
-    <section class="menu-section section-pad" id="menu">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Explore Our Menu</h2>
-          <p class="section-subtitle">Freshly prepared favorites, made just for you.</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filter menu">
-          <button class="filter-chip selected" data-category="All">All</button>
-          <button class="filter-chip" data-category="Starters">Starters</button>
-          <button class="filter-chip" data-category="Main Courses">Main Courses</button>
-          <button class="filter-chip" data-category="Rice & Noodles">Rice &amp; Noodles</button>
-          <button class="filter-chip" data-category="Drinks">Drinks</button>
-          <button class="filter-chip" data-category="Desserts">Desserts</button>
-        </div>
-        <div class="menu-grid" id="menu-grid">
-          <article class="dish-card" data-category="Main Courses" data-name="Grilled Salmon">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=85" alt="Grilled salmon served with vegetables"><button class="favorite" aria-label="Add Grilled Salmon to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Grilled Salmon</h3><p>LKR 3,250</p></div><button class="add-button" data-dish="Grilled Salmon" aria-label="Add Grilled Salmon">+</button></div>
-          </article>
-          <article class="dish-card" data-category="Main Courses" data-name="Chicken Pasta">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Creamy chicken pasta"><button class="favorite" aria-label="Add Chicken Pasta to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Chicken Pasta</h3><p>LKR 2,450</p></div><button class="add-button" data-dish="Chicken Pasta" aria-label="Add Chicken Pasta">+</button></div>
-          </article>
-          <article class="dish-card" data-category="Main Courses" data-name="Beef Steak">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Beef steak with potatoes"><button class="favorite" aria-label="Add Beef Steak to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Beef Steak</h3><p>LKR 4,500</p></div><button class="add-button" data-dish="Beef Steak" aria-label="Add Beef Steak">+</button></div>
-          </article>
-          <article class="dish-card" data-category="Rice & Noodles" data-name="Seafood Rice">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=85" alt="Seafood fried rice"><button class="favorite" aria-label="Add Seafood Rice to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Seafood Rice</h3><p>LKR 2,350</p></div><button class="add-button" data-dish="Seafood Rice" aria-label="Add Seafood Rice">+</button></div>
-          </article>
-          <article class="dish-card extra-dish" data-category="Starters" data-name="Bruschetta">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=800&q=85" alt="Fresh bruschetta"><button class="favorite" aria-label="Add Bruschetta to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Bruschetta</h3><p>LKR 1,250</p></div><button class="add-button" data-dish="Bruschetta">+</button></div>
-          </article>
-          <article class="dish-card extra-dish" data-category="Drinks" data-name="Fresh Lime Juice">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1513558161293-c613a5f5a7fa?auto=format&fit=crop&w=800&q=85" alt="Fresh lime drink"><button class="favorite" aria-label="Add Fresh Lime Juice to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Fresh Lime Juice</h3><p>LKR 650</p></div><button class="add-button" data-dish="Fresh Lime Juice">+</button></div>
-          </article>
-          <article class="dish-card extra-dish" data-category="Desserts" data-name="Chocolate Dessert">
-            <div class="dish-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake dessert"><button class="favorite" aria-label="Add Chocolate Dessert to favorites">♡</button></div>
-            <div class="dish-info"><div><h3>Chocolate Dessert</h3><p>LKR 950</p></div><button class="add-button" data-dish="Chocolate Dessert">+</button></div>
-          </article>
-        </div>
-        <div class="menu-actions">
-          <button class="button button-light" id="browse-menu">Browse Full Menu (15 Dishes)</button>
-          <button class="button button-light" id="dietary-button">☷ &nbsp;Search &amp; Dietary Filters</button>
-        </div>
-        <p class="empty-state" id="empty-state" hidden>No dishes match your search.</p>
-      </div>
-    </section>
-
-    <section class="about-section container" id="about">
-      <div class="about-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Warm and welcoming restaurant interior"></div>
-      <div class="about-copy">
-        <h2>About DineFlow</h2>
-        <p>DineFlow is a modern restaurant that brings together great food, warm hospitality and a comfortable dining experience for families, friends and food lovers.</p>
-        <a class="button button-light" href="#contact">Learn More &nbsp; →</a>
-      </div>
-    </section>
-
-    <section class="reservation-banner" id="reservation">
-      <div class="container reservation-inner">
-        <div class="reservation-icon">▦</div>
-        <div><h2>Make a Reservation</h2><p>Book your table in advance and enjoy a hassle-free dining experience.</p></div>
-        <button class="button" id="reserve-button">Reserve Now</button>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <div class="container footer-main">
-      <a class="brand" href="#home"><span class="brand-icon">♜</span><span>DineFlow</span></a>
-      <nav class="footer-links"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#reservation">Reservations</a><a href="#contact">Contact</a></nav>
-      <div class="contact-details"><span>♧ Galle Road, Matara, Sri Lanka</span><a href="tel:+94771234567">♧ +94 77 123 4567</a><a href="mailto:info@dineflow.com">✉ info@dineflow.com</a></div>
-      <div class="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">yt</a></div>
     </div>
-    <div class="container copyright">© 2026 DineFlow. All rights reserved.</div>
-  </footer>
 
-  <dialog id="reservation-dialog" class="modal">
-    <form method="dialog" id="reservation-form">
-      <button class="modal-close" aria-label="Close">×</button>
-      <h2>Reserve a Table</h2>
-      <p>Choose your preferred date and time.</p>
-      <label>Your name<input required name="name" placeholder="Full name"></label>
-      <label>Phone number<input required name="phone" type="tel" placeholder="+94"></label>
-      <div class="form-row"><label>Date<input required name="date" type="date" id="reservation-date"></label><label>Time<input required name="time" type="time"></label></div>
-      <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
-      <button class="button submit-button" value="confirm">Confirm Reservation</button>
-    </form>
-  </dialog>
-  <dialog id="filter-dialog" class="modal">
-    <form method="dialog" id="dietary-form">
-      <button class="modal-close" aria-label="Close">×</button>
-      <h2>Find a Dish</h2>
-      <p>Search our menu and choose a category.</p>
-      <label>Search<input id="modal-search" type="search" placeholder="Try salmon, pasta..."></label>
-      <label>Category<select id="modal-category"><option>All</option><option>Starters</option><option>Main Courses</option><option>Rice & Noodles</option><option>Drinks</option><option>Desserts</option></select></label>
-      <button class="button submit-button" id="apply-filters" value="apply">Apply Filters</button>
-    </form>
-  </dialog>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="feature-bar">
+        <div class="feature-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+            </svg>
+            Authontic Flavours
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="feature-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+            Fresh Ingrediants
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="feature-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>
+        </svg>
+            Quick Service
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="feature-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            Loved by Customer
+        </div>
+    </div>
+    
+    <div id="explore-menu">Explore Our Menu</div>
+
+  <section class="menu-section section-pad" id="menu">
+    <div class="container">
+    <article class="dish-card" >
+      <div class="dish-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Creamy chicken pasta"></div>
+      <div class="dish-info"><div><h3>Chicken Pasta</h3><p>LKR 2,450</p></div></div>
+    </article>
+    <article class="dish-card" >
+      <div class="dish-image"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Beef steak with potatoes"></div>
+      <div class="dish-info"><div><h3>Beef Steak</h3><p>LKR 4,500</p></div></div>
+    </article>
+    <article class="dish-card" >
+      <div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=85" alt="Seafood fried rice"></div>
+      <div class="dish-info"><div><h3>Beef Steak</h3><p>LKR 4,500</p></div></div>
+    </article>
+    <article class="dish-card extra-dish">
+      <div class="dish-image"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=800&q=85" alt="Fresh bruschetta"></div>
+      <div class="dish-info"><div><h3>Bruschetta</h3><p>LKR 1,250</p></div></div>
+    </article>
+    </div>
+  </section>
+  
+  <section class="about-section container" id="about">
+    <div class="about-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Warm and welcoming restaurant interior"></div>
+    <div class="about-copy">
+      <h2>About DineFlow</h2>
+      <p>DineFlow is a modern restaurant that brings together great food, warm hospitality and a comfortable dining experience for families, friends and food lovers.</p>
+      <a class="button button-light" href="#contact">Learn More</a>
+    </div>
+  </section>
+     
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-main">
+    <a class="brand" href="#home">
+      <span class="brand-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f7c46c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+        </svg>
+      </span>
+      <span>Dine<span style="color:red;">Flow</span></span>
+    </a>
+
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#reservation">Reservations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="contact-details">
+      <span> Galle Road, Matara, Sri Lanka</span>
+      <a href="tel:+94771234567"> +94 77 123 4567</a>
+      <a href="mailto:info@dineflow.com">info@dineflow.com</a>
+    </div>
+
+    <div class="social-links">
+       
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+        </svg>
+      </a>
+
+  
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+      </a>
+
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        </svg>
+  </a>
+  </div>
+
+  <div class="container copyright">
+    © 2026 DineFlow. All rights reserved.
+  </div>
+</footer>
+
+         
+  
 </body>
 </html>
