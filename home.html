@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DineFlow — delicious meals, fresh ingredients and a cozy dining experience.">
+  <title>DineFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="#home" aria-label="DineFlow home"><span class="brand-icon">♜</span><span>DineFlow</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#reservation">Reservations</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn search-toggle" aria-label="Search">⌕</button>
+        <button class="icon-btn" aria-label="Notifications">♧</button>
+        <a class="signin" href="#contact"><span>♙</span> Sign In</a>
+        <button class="cart-button" aria-label="Shopping cart">🛒<span class="cart-count">0</span></button>
+        <a class="button button-small" href="#menu">Order Now</a>
+      </div>
+    </div>
+    <div class="search-panel container"><input id="menu-search" type="search" placeholder="Search dishes..." aria-label="Search dishes"></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Dine, Order,<br>Repeat!</h1>
+        <p>Experience delicious meals, fresh ingredients and a cozy<br class="desktop-break"> atmosphere at DineFlow.</p>
+        <div class="hero-buttons">
+          <a class="button" href="#menu">🛒 &nbsp;Order Online</a>
+          <a class="button button-outline" href="#reservation">▣ &nbsp;Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Our benefits">
+      <div class="container benefit-grid">
+        <div>♜ <span>Authentic Flavors</span></div>
+        <div>♧ <span>Fresh Ingredients</span></div>
+        <div>♧ <span>Quick Service</span></div>
+        <div>♙ <span>Loved by Customers</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Explore Our Menu</h2>
+          <p class="section-subtitle">Freshly prepared favorites, made just for you.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter menu">
+          <button class="filter-chip selected" data-category="All">All</button>
+          <button class="filter-chip" data-category="Starters">Starters</button>
+          <button class="filter-chip" data-category="Main Courses">Main Courses</button>
+          <button class="filter-chip" data-category="Rice & Noodles">Rice &amp; Noodles</button>
+          <button class="filter-chip" data-category="Drinks">Drinks</button>
+          <button class="filter-chip" data-category="Desserts">Desserts</button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+          <article class="dish-card" data-category="Main Courses" data-name="Grilled Salmon">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=85" alt="Grilled salmon served with vegetables"><button class="favorite" aria-label="Add Grilled Salmon to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Grilled Salmon</h3><p>LKR 3,250</p></div><button class="add-button" data-dish="Grilled Salmon" aria-label="Add Grilled Salmon">+</button></div>
+          </article>
+          <article class="dish-card" data-category="Main Courses" data-name="Chicken Pasta">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Creamy chicken pasta"><button class="favorite" aria-label="Add Chicken Pasta to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Chicken Pasta</h3><p>LKR 2,450</p></div><button class="add-button" data-dish="Chicken Pasta" aria-label="Add Chicken Pasta">+</button></div>
+          </article>
+          <article class="dish-card" data-category="Main Courses" data-name="Beef Steak">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Beef steak with potatoes"><button class="favorite" aria-label="Add Beef Steak to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Beef Steak</h3><p>LKR 4,500</p></div><button class="add-button" data-dish="Beef Steak" aria-label="Add Beef Steak">+</button></div>
+          </article>
+          <article class="dish-card" data-category="Rice & Noodles" data-name="Seafood Rice">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=85" alt="Seafood fried rice"><button class="favorite" aria-label="Add Seafood Rice to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Seafood Rice</h3><p>LKR 2,350</p></div><button class="add-button" data-dish="Seafood Rice" aria-label="Add Seafood Rice">+</button></div>
+          </article>
+          <article class="dish-card extra-dish" data-category="Starters" data-name="Bruschetta">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=800&q=85" alt="Fresh bruschetta"><button class="favorite" aria-label="Add Bruschetta to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Bruschetta</h3><p>LKR 1,250</p></div><button class="add-button" data-dish="Bruschetta">+</button></div>
+          </article>
+          <article class="dish-card extra-dish" data-category="Drinks" data-name="Fresh Lime Juice">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1513558161293-c613a5f5a7fa?auto=format&fit=crop&w=800&q=85" alt="Fresh lime drink"><button class="favorite" aria-label="Add Fresh Lime Juice to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Fresh Lime Juice</h3><p>LKR 650</p></div><button class="add-button" data-dish="Fresh Lime Juice">+</button></div>
+          </article>
+          <article class="dish-card extra-dish" data-category="Desserts" data-name="Chocolate Dessert">
+            <div class="dish-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake dessert"><button class="favorite" aria-label="Add Chocolate Dessert to favorites">♡</button></div>
+            <div class="dish-info"><div><h3>Chocolate Dessert</h3><p>LKR 950</p></div><button class="add-button" data-dish="Chocolate Dessert">+</button></div>
+          </article>
+        </div>
+        <div class="menu-actions">
+          <button class="button button-light" id="browse-menu">Browse Full Menu (15 Dishes)</button>
+          <button class="button button-light" id="dietary-button">☷ &nbsp;Search &amp; Dietary Filters</button>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No dishes match your search.</p>
+      </div>
+    </section>
+
+    <section class="about-section container" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Warm and welcoming restaurant interior"></div>
+      <div class="about-copy">
+        <h2>About DineFlow</h2>
+        <p>DineFlow is a modern restaurant that brings together great food, warm hospitality and a comfortable dining experience for families, friends and food lovers.</p>
+        <a class="button button-light" href="#contact">Learn More &nbsp; →</a>
+      </div>
+    </section>
+
+    <section class="reservation-banner" id="reservation">
+      <div class="container reservation-inner">
+        <div class="reservation-icon">▦</div>
+        <div><h2>Make a Reservation</h2><p>Book your table in advance and enjoy a hassle-free dining experience.</p></div>
+        <button class="button" id="reserve-button">Reserve Now</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-main">
+      <a class="brand" href="#home"><span class="brand-icon">♜</span><span>DineFlow</span></a>
+      <nav class="footer-links"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#reservation">Reservations</a><a href="#contact">Contact</a></nav>
+      <div class="contact-details"><span>♧ Galle Road, Matara, Sri Lanka</span><a href="tel:+94771234567">♧ +94 77 123 4567</a><a href="mailto:info@dineflow.com">✉ info@dineflow.com</a></div>
+      <div class="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="YouTube">yt</a></div>
+    </div>
+    <div class="container copyright">© 2026 DineFlow. All rights reserved.</div>
+  </footer>
+
+  <dialog id="reservation-dialog" class="modal">
+    <form method="dialog" id="reservation-form">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h2>Reserve a Table</h2>
+      <p>Choose your preferred date and time.</p>
+      <label>Your name<input required name="name" placeholder="Full name"></label>
+      <label>Phone number<input required name="phone" type="tel" placeholder="+94"></label>
+      <div class="form-row"><label>Date<input required name="date" type="date" id="reservation-date"></label><label>Time<input required name="time" type="time"></label></div>
+      <label>Guests<select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+      <button class="button submit-button" value="confirm">Confirm Reservation</button>
+    </form>
+  </dialog>
+  <dialog id="filter-dialog" class="modal">
+    <form method="dialog" id="dietary-form">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h2>Find a Dish</h2>
+      <p>Search our menu and choose a category.</p>
+      <label>Search<input id="modal-search" type="search" placeholder="Try salmon, pasta..."></label>
+      <label>Category<select id="modal-category"><option>All</option><option>Starters</option><option>Main Courses</option><option>Rice & Noodles</option><option>Drinks</option><option>Desserts</option></select></label>
+      <button class="button submit-button" id="apply-filters" value="apply">Apply Filters</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
