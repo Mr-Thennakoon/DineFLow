@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Popup</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    <!-- Contact Popup -->
+    <div class="modal" id="contactModal">
+
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <h2>Contact DineFlow</h2>
+                <button id="closePopup" class="close-btn">&times;</button>
+            </div>
+
+            <!-- Form -->
+            <div class="modal-body">
+
+                <div class="contact-info">
+                    <span>☎ +94 77 123 4567</span>
+                    <span>✉ info@dineflow.com</span>
+                </div>
+
+                <form id="contactForm">
+
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Full name" required>
+
+                    <label>Email_Address</label>
+                    <input type="email" placeholder="you@example.com" required>
+
+                    <label>Message or Private Dining Inquiry</label>
+                    <textarea placeholder="Tell us about your inquiry..." required></textarea>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="contact.js"></script>
+</body>
+</html>
