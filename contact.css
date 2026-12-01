@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:#f4eee5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+}
+
+/* Popup background */
+.modal {
+    display:flex;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Popup box */
+.modal-content {
+    width: 100%;
+    max-width: 680px;
+    background: #fff8ed;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+/* Header */
+.modal-header {
+    background: #271208;
+    color: white;
+    padding: 24px 28px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+/* Close button */
+.close-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Popup body */
+.modal-body {
+    padding: 28px;
+}
+
+/* Contact information */
+.contact-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background: white;
+    border: 1px solid #e4d9c8;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dfd5c6;
+    border-radius: 12px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #f5c66f;
+}
+
+/* Submit button */
+.submit-btn {
+    margin-top: 14px;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #f5c66f;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #edb957;
+}
+
+
+
