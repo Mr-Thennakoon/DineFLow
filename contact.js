@@ -27,6 +27,6 @@ form.addEventListener("submit", function(event) {
 
     form.reset();
 
-    modal.style.display = "none";
+    window.location.href="home.html";
 
 });
