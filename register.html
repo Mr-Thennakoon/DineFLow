@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DineFlow - Create Account</title>
+  <link rel="stylesheet" href="register.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="access-card">
+    <header class="top">
+      <div><h1>♙ DineFlow Member Access</h1><p>Sign in or create an account for order history &amp; personalized discounts</p></div>
+      <button class="close" onclick="goHome()" aria-label="Close">×</button>
+    </header>
+
+    <nav class="switch">
+      <a href="signin.html">Sign In</a>
+      <a class="active" href="register.html">Create Account</a>
+    </nav>
+
+    <form id="registerForm">
+      <div class="two-columns">
+        <label>Full Name
+          <input id="fullName" type="text" placeholder="Adithya lochana" required>
+        </label>
+        <label>Phone Number
+          <input id="phone" type="tel" placeholder="+94 71 068 7260" required>
+        </label>
+      </div>
+      <label>Email Address
+        <input id="registerEmail" type="email" placeholder="adithya@example.com" required>
+      </label>
+      <label>Default Delivery Address (Optional)
+        <input id="address" type="text" placeholder="Galle Road, Matara">
+      </label>
+      <label>Password (min 6 characters)
+        <input id="registerPassword" type="password" minlength="6" placeholder="Create a secure password" required>
+      </label>
+      <button class="main-button" type="submit">Create Account &amp; Claim 15% Off</button>
+    </form>
+  </main>
+</body>
+</html>

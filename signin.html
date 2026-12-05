@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DineFlow - Sign In</title>
+  <link rel="stylesheet" href="signin.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="access-card">
+    <header class="top">
+      <div><h1>♙ DineFlow Member Access</h1><p>Sign in to view order history &amp; personalized discounts</p></div>
+      <button class="close" onclick="goHome()" aria-label="Close">×</button>
+    </header>
+
+    <nav class="switch">
+      <a class="active" href="signin.html">Sign In</a>
+      <a href="register.html">Create Account</a>
+    </nav>
+
+    <form id="signInForm">
+      <label>Email Address
+        <input id="loginEmail" type="email" placeholder="kasun@dineflow.com" required>
+      </label>
+      <label>Password
+        <input id="loginPassword" type="password" placeholder="Enter your password" required>
+      </label>
+      <button class="main-button" type="submit">Sign In</button>
+    </form>
+
+    <div class="demo">
+      <span>Want to preview member perks right away?</span>
+      <button type="button" class="demo-link" onclick="loginDemo()">Sign in as Demo Member (Kasun)</button>
+    </div>
+    <p class="note">Demo account: use the special button above. New members must create an account first.</p>
+  </main>
+</body>
+</html>

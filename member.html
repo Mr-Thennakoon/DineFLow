@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DineFlow Member Dashboard</title>
+  <link rel="stylesheet" href="member.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="member-header">
+      <div><h1>♙ <span id="memberName">Welcome</span></h1><p><span id="memberEmail"></span> · <span id="points">150</span> Loyalty Points</p></div>
+      <button class="close" onclick="goHome()" aria-label="Close">×</button>
+    </header>
+
+    <nav class="tabs">
+      <button class="selected" onclick="showTab('discounts', this)">Personalized Discounts</button>
+      <button onclick="showTab('orders', this)">Order History (0)</button>
+      <button onclick="showTab('favorites', this)">Favorites (0)</button>
+      <button class="signout" onclick="signOut()">⇥ Sign Out</button>
+    </nav>
+
+    <section class="content">
+      <div class="reward">
+        <div><strong>DineFlow Gold Rewards</strong><h2><span id="rewardPoints">150</span> Points</h2><p>Earn 1 point for every LKR 100 spent on DineFlow orders.</p></div>
+        <span class="medal">♙</span>
+      </div>
+
+      <div id="discounts" class="tab-content">
+        <h3>✧ Your Personalized Discounts</h3>
+        <div class="discount-grid">
+          <article class="discount"><b>WELCOME15 · 15% OFF</b><h4>Welcome Member Reward</h4><p>15% off your order for signed-in DineFlow members.</p><button onclick="applyCoupon('WELCOME15')">Apply WELCOME15 to Cart</button></article>
+          <article class="discount"><b>DINEGOLD10 · 10% OFF</b><h4>DineFlow Loyalty 10%</h4><p>10% off any order above LKR 2,000 for registered guests.</p><button onclick="applyCoupon('DINEGOLD10')">Apply DINEGOLD10 to Cart</button></article>
+          <article class="discount"><b>MATARA5 · 5% OFF</b><h4>Guest Table Treat</h4><p>5% off online orders across Matara.</p><button onclick="applyCoupon('MATARA5')">Apply MATARA5 to Cart</button></article>
+        </div>
+      </div>
+
+      <div id="orders" class="tab-content hidden"><h3>Order History</h3><p class="empty">You have no orders yet.</p></div>
+      <div id="favorites" class="tab-content hidden"><h3>Your Favorites</h3><p class="empty">Your favorite items will appear here.</p></div>
+
+      <section class="recommended">
+        <h3>Recommended For Your Palate</h3>
+        <div class="food-grid">
+          <article><b>Grilled Salmon</b><p>LKR 3,250</p><button onclick="quickAdd('Grilled Salmon')">+ Quick Add</button></article>
+          <article><b>Chicken Pasta</b><p>LKR 2,450</p><button onclick="quickAdd('Chicken Pasta')">+ Quick Add</button></article>
+          <article><b>Beef Steak</b><p>LKR 4,500</p><button onclick="quickAdd('Beef Steak')">+ Quick Add</button></article>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
