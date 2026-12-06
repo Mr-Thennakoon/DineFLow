@@ -5,14 +5,14 @@ const form = document.getElementById("contactForm");
 
 
 closeBtn.addEventListener("click", function() {
-    window.location.href="home.html";
+    window.location.href="index.html";
 });
 
 // Close when clicking outside popup
 modal.addEventListener("click", function(event) {
 
     if (event.target === modal) {
-        window.location.href="home.html";
+        window.location.href="index.html";
     }
 
 });
@@ -27,6 +27,6 @@ form.addEventListener("submit", function(event) {
 
     form.reset();
 
-    window.location.href="home.html";
+    window.location.href="index.html";
 
 });
