@@ -1,7 +1,7 @@
 // Home page navigation
 function goHome() {
   // enter home page name
-   window.location.href = "home.html";
+   window.location.href = "index.html";
 }
 
 // Special demo member account
