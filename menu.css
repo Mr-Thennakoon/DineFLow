@@ -423,3 +423,13 @@
     min-height: 0;
   }
 }
+
+ .contact-details {
+    display: flex;
+    align-items: center;
+    color: #d3c0ae;
+    gap: 15px;
+    font-size: 11px;
+    white-space: nowrap;
+    
+}
