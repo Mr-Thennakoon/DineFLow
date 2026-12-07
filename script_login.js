@@ -1,19 +1,9 @@
 function goHome() {
-   window.location.href = "index.html";
-}
-
-function loginDemo() {
-  const demoMember = {
-    name: "Kasun Perera",
-    email: "kasun@dineflow.com",
-    points: 420,
-    isDemo: true
-  };
-  localStorage.setItem("currentMember", JSON.stringify(demoMember));
-  window.location.href = "member.html";
+  window.location.href = "index.html";
 }
 
 const registerForm = document.getElementById("registerForm");
+
 if (registerForm) {
   registerForm.addEventListener("submit", function(event) {
     event.preventDefault();
@@ -24,29 +14,30 @@ if (registerForm) {
       email: document.getElementById("registerEmail").value.trim().toLowerCase(),
       address: document.getElementById("address").value.trim(),
       password: document.getElementById("registerPassword").value,
-      points: 150,
-      isDemo: false
+      points: 150
     };
 
     let accounts = JSON.parse(localStorage.getItem("members")) || [];
+
     const alreadyExists = accounts.some(account => account.email === member.email);
 
-    if (alreadyExists || member.email === "kasun@dineflow.com") {
+    if (alreadyExists) {
       alert("This email is already registered. Please sign in.");
       return;
     }
 
     accounts.push(member);
-    localStorage.setItem("members", JSON.stringify(accounts));
 
-    // Sign in only after successful account creation
+    localStorage.setItem("members", JSON.stringify(accounts));
     localStorage.setItem("currentMember", JSON.stringify(member));
+
     alert("Account created successfully!");
     window.location.href = "member.html";
   });
 }
 
 const signInForm = document.getElementById("signInForm");
+
 if (signInForm) {
   signInForm.addEventListener("submit", function(event) {
     event.preventDefault();
@@ -55,6 +46,7 @@ if (signInForm) {
     const password = document.getElementById("loginPassword").value;
 
     const accounts = JSON.parse(localStorage.getItem("members")) || [];
+
     const member = accounts.find(account =>
       account.email === email && account.password === password
     );
@@ -63,7 +55,7 @@ if (signInForm) {
       localStorage.setItem("currentMember", JSON.stringify(member));
       window.location.href = "member.html";
     } else {
-      alert("Account not found or password is incorrect. Please create an account first.");
+      alert("Account not found or password is incorrect.");
     }
   });
 }
@@ -82,10 +74,16 @@ if (window.location.pathname.endsWith("member.html")) {
 }
 
 function showTab(tabName, clickedButton) {
-  document.querySelectorAll(".tab-content").forEach(section => section.classList.add("hidden"));
+  document.querySelectorAll(".tab-content").forEach(section => {
+    section.classList.add("hidden");
+  });
+
   document.getElementById(tabName).classList.remove("hidden");
 
-  document.querySelectorAll(".tabs button").forEach(button => button.classList.remove("selected"));
+  document.querySelectorAll(".tabs button").forEach(button => {
+    button.classList.remove("selected");
+  });
+
   clickedButton.classList.add("selected");
 }
 
