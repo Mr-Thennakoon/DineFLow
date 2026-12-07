@@ -7,6 +7,7 @@ function showPopup(event){
 
 function closeBtn(){
     document.getElementById("popupBg").style.display = "none"; 
+    window.location.href="index.html";
 }
 
 function closePopup(event){
