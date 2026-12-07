@@ -182,10 +182,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     document.querySelector(".cart-button")?.addEventListener("click", () => {
-        showToast(
-            `You have ${cartQuantity} ${cartQuantity === 1 ? "item" : "items"} in your cart`
-        );
-    });
+    cartQuantity = 0;
+
+    localStorage.setItem("dineflowCartQuantity", "0");
+
+    updateCartCount();
+
+    showToast("Your cart has been cleared!"); });
 
     updateCartCount();
     filterMenu();
