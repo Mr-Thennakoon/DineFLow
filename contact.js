@@ -8,7 +8,6 @@ closeBtn.addEventListener("click", function() {
     window.location.href="index.html";
 });
 
-// Close when clicking outside popup
 modal.addEventListener("click", function(event) {
 
     if (event.target === modal) {
@@ -17,8 +16,6 @@ modal.addEventListener("click", function(event) {
 
 });
 
-
-// Form submission
 form.addEventListener("submit", function(event) {
 
     event.preventDefault();

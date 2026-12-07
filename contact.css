@@ -15,7 +15,6 @@ body {
     min-height:100vh;
 }
 
-/* Popup background */
 .modal {
     display:flex;
     position: fixed;
@@ -29,7 +28,6 @@ body {
     padding: 20px;
 }
 
-/* Popup box */
 .modal-content {
     width: 100%;
     max-width: 680px;
@@ -38,7 +36,6 @@ body {
     overflow: hidden;
 }
 
-/* Header */
 .modal-header {
     background: #271208;
     color: white;
@@ -54,7 +51,6 @@ body {
     font-size: 24px;
 }
 
-/* Close button */
 .close-btn {
     background: none;
     border: none;
@@ -62,13 +58,10 @@ body {
     font-size: 28px;
     cursor: pointer;
 }
-
-/* Popup body */
 .modal-body {
     padding: 28px;
 }
 
-/* Contact information */
 .contact-info {
     display: flex;
     justify-content: space-between;
@@ -81,7 +74,6 @@ body {
     font-size: 14px;
 }
 
-/* Form */
 form {
     display: flex;
     flex-direction: column;
@@ -112,7 +104,6 @@ input:focus, textarea:focus {
     outline: 2px solid #f5c66f;
 }
 
-/* Submit button */
 .submit-btn {
     margin-top: 14px;
     padding: 16px;

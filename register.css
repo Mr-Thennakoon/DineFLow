@@ -20,8 +20,4 @@ label { display: block; margin: 16px 0; font-weight: bold; }
 input { display: block; width: 100%; margin-top: 8px; padding: 14px 17px; border: 1px solid #dfd0ba; border-radius: 14px; background: white; font-size: 16px; }
 .two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .main-button { width: 100%; padding: 16px; margin: 4px 0 18px; border: 0; border-radius: 30px; background: #f5c66f; color: #321b10; font-size: 17px; font-weight: bold; cursor: pointer; }
-@media (max-width: 600px) {
-  body { padding: 12px; } .top { padding: 18px; } h1 { font-size: 21px; }
-  .switch { margin: 20px 18px; } form { padding: 0 18px 10px; }
-  .two-columns { grid-template-columns: 1fr; gap: 0; }
-}
+

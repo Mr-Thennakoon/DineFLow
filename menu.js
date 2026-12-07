@@ -1,10 +1,4 @@
-// ==========================================
-// DINEFLOW MENU PAGE - JAVASCRIPT
-// ==========================================
-
 document.addEventListener("DOMContentLoaded", () => {
-
-    // Get HTML elements
     const cards = [...document.querySelectorAll(".dish-card")];
     const categoryButtons = [...document.querySelectorAll(".filter-chip")];
 
@@ -31,9 +25,6 @@ document.addEventListener("DOMContentLoaded", () => {
     let activeCategory = "All";
     let toastTimer;
 
-    // ==========================================
-    // SHOPPING CART
-    // ==========================================
 
     let cartQuantity = Number(
         localStorage.getItem("dineflowCartQuantity") || 0
@@ -51,9 +42,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // ==========================================
-    // TOAST NOTIFICATION
-    // ==========================================
 
     function showToast(message) {
 
@@ -73,9 +61,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // ==========================================
-    // MENU CATEGORY FILTERING
-    // ==========================================
 
     function chooseCategory(category) {
 
@@ -109,9 +94,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // MENU SEARCH AND FILTERING
-    // ==========================================
 
     function filterMenu() {
 
@@ -146,7 +128,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
-        // Update number of displayed dishes
 
         if (resultCount) {
 
@@ -155,7 +136,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
-        // Display empty search message
 
         if (noResults) {
             noResults.hidden = visibleCount !== 0;
@@ -165,15 +145,12 @@ document.addEventListener("DOMContentLoaded", () => {
             menuGrid.hidden = visibleCount === 0;
         }
 
-        // Display or hide clear-search button
 
         if (clearSearch) {
             clearSearch.hidden = !term;
         }
 
     }
-
-    // Main menu search
 
     menuSearch?.addEventListener("input", () => {
 
@@ -184,8 +161,6 @@ document.addEventListener("DOMContentLoaded", () => {
         filterMenu();
 
     });
-
-    // Header search
 
     headerSearch?.addEventListener("input", () => {
 
@@ -200,8 +175,6 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
     });
-
-    // Clear search button
 
     clearSearch?.addEventListener("click", () => {
 
@@ -219,8 +192,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // Reset menu button
-
     resetMenu?.addEventListener("click", () => {
 
         if (menuSearch) {
@@ -235,9 +206,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // FAVOURITE BUTTONS
-    // ==========================================
 
     document.querySelectorAll(".favorite").forEach(button => {
 
@@ -267,17 +235,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // ADD TO CART
-    // ==========================================
-
     document.querySelectorAll(".add-button").forEach(button => {
 
         button.addEventListener("click", () => {
 
             cartQuantity++;
-
-            // Save cart quantity in browser storage
 
             localStorage.setItem(
                 "dineflowCartQuantity",
@@ -294,10 +256,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // MOBILE NAVIGATION
-    // ==========================================
-
     menuToggle?.addEventListener("click", () => {
 
         const isOpen =
@@ -312,8 +270,6 @@ document.addEventListener("DOMContentLoaded", () => {
             isOpen ? "×" : "☰";
 
     });
-
-    // Close navigation after selecting a page
 
     mainNav?.querySelectorAll("a").forEach(link => {
 
@@ -334,10 +290,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // HEADER SEARCH PANEL
-    // ==========================================
-
     searchToggle?.addEventListener("click", () => {
 
         const isOpen =
@@ -354,9 +306,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-    // ==========================================
-    // NOTIFICATIONS
-    // ==========================================
 
     document
         .querySelector(".notification-button")
@@ -366,9 +315,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
-    // ==========================================
-    // CART BUTTON
-    // ==========================================
 
     document
         .querySelector(".cart-button")
@@ -381,10 +327,6 @@ document.addEventListener("DOMContentLoaded", () => {
             );
 
         });
-
-    // ==========================================
-    // INITIALIZE MENU
-    // ==========================================
 
     updateCartCount();
 

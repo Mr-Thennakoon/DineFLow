@@ -1,10 +1,7 @@
-// Home page navigation
 function goHome() {
-  // enter home page name
    window.location.href = "index.html";
 }
 
-// Special demo member account
 function loginDemo() {
   const demoMember = {
     name: "Kasun Perera",
@@ -16,7 +13,6 @@ function loginDemo() {
   window.location.href = "member.html";
 }
 
-// Create a new account and save its details in this browser
 const registerForm = document.getElementById("registerForm");
 if (registerForm) {
   registerForm.addEventListener("submit", function(event) {
@@ -50,7 +46,6 @@ if (registerForm) {
   });
 }
 
-// Sign in: only saved accounts can sign in
 const signInForm = document.getElementById("signInForm");
 if (signInForm) {
   signInForm.addEventListener("submit", function(event) {
@@ -73,7 +68,6 @@ if (signInForm) {
   });
 }
 
-// Load the signed-in member's details on the dashboard
 if (window.location.pathname.endsWith("member.html")) {
   const member = JSON.parse(localStorage.getItem("currentMember"));
 
@@ -87,7 +81,6 @@ if (window.location.pathname.endsWith("member.html")) {
   }
 }
 
-// Dashboard tabs
 function showTab(tabName, clickedButton) {
   document.querySelectorAll(".tab-content").forEach(section => section.classList.add("hidden"));
   document.getElementById(tabName).classList.remove("hidden");
@@ -96,13 +89,11 @@ function showTab(tabName, clickedButton) {
   clickedButton.classList.add("selected");
 }
 
-// Sign out
 function signOut() {
   localStorage.removeItem("currentMember");
   window.location.href = "signin.html";
 }
 
-// Small demo actions for the buttons
 function applyCoupon(code) {
   alert(code + " applied to your cart!");
 }

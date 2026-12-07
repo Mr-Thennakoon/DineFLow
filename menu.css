@@ -1,9 +1,3 @@
-/* =========================================================
-   DINEFLOW — MENU PAGE
-   Shared colours, typography, buttons, header and footer
-   are supplied by common.css.
-   ========================================================= */
-
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -16,7 +10,6 @@
   border: 0;
 }
 
-/* ---------- Menu hero ---------- */
 .menu-hero {
   min-height: 285px;
   position: relative;
@@ -56,7 +49,6 @@
   font-size: 14px;
 }
 
-/* ---------- Main menu area ---------- */
 .menu-page-section {
   padding: 54px 0 68px;
 }
@@ -263,7 +255,6 @@
   display: none;
 }
 
-/* ---------- Empty search result ---------- */
 .no-results {
   padding: 55px 20px;
   text-align: center;
@@ -290,7 +281,6 @@
   font-size: 12px;
 }
 
-/* ---------- Closing callout ---------- */
 .menu-note {
   padding: 34px 0;
   background: #f0e1cc;
@@ -316,7 +306,6 @@
   line-height: 1.6;
 }
 
-/* ---------- Toast ---------- */
 .toast {
   position: fixed;
   left: 50%;
@@ -338,7 +327,6 @@
   transform: translate(-50%, 0);
 }
 
-/* ---------- Responsive menu layout ---------- */
 @media (max-width: 900px) {
   .menu-tools {
     align-items: flex-start;

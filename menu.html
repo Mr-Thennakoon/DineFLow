@@ -10,7 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- Shared site styles first, page-specific styles second. -->
   <link rel="stylesheet" href="common.css">
   <link rel="stylesheet" href="menu.css">
   <script src="menu.js" defer></script>
@@ -20,7 +19,7 @@
 
   <header class="site-header" id="home">
   <div class="nav-wrap container">
-    <a class="brand" href="#home" aria-label="DineFlow home">
+    <a class="brand" href="index.html" aria-label="DineFlow home">
       <span class="brand-icon">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f7c46c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
@@ -35,7 +34,7 @@
 
     <nav class="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a class="active" href="#menu">Menu</a>
+      <a class="active" href="menu.html">Menu</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
       <a href="reservation.html">Reservations</a>
@@ -47,7 +46,7 @@
       <button class="cart-button" aria-label="Shopping cart">
         🛒<span class="cart-count">0</span>
       </button>
-      <a class="button button-small" href="#menu">Order Now</a>
+      <a class="button button-small" href="menu.html">Order Now</a>
     </div>
   </div>
 
@@ -62,7 +61,6 @@
 </header>
 
   <main>
-    <!-- ==================== MENU INTRO ==================== -->
     <section class="menu-hero">
       <div class="menu-hero-shade"></div>
       <div class="container menu-hero-content">
@@ -73,7 +71,6 @@
       </div>
     </section>
 
-    <!-- ==================== MENU CONTENT ==================== -->
     <section class="menu-page-section" id="menu-list">
       <div class="container">
         <div class="menu-intro-row">
@@ -104,7 +101,6 @@
         </div>
 
         <div class="menu-grid" id="menu-grid">
-          <!-- Starters -->
           <article class="dish-card" data-category="Starters" data-name="Bruschetta" data-description="Toasted bread, tomato, basil and olive oil">
             <div class="dish-image">
               <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=900&q=85" alt="Fresh tomato bruschetta on toasted bread" loading="lazy">
@@ -141,7 +137,6 @@
             </div>
           </article>
 
-          <!-- Main courses -->
           <article class="dish-card" data-category="Main Courses" data-name="Grilled Salmon" data-description="Grilled salmon served with seasonal vegetables">
             <div class="dish-image">
               <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=85" alt="Grilled salmon served with vegetables" loading="lazy">
@@ -189,7 +184,6 @@
             </div>
           </article>
 
-          <!-- Rice and noodles -->
           <article class="dish-card" data-category="Rice &amp; Noodles" data-name="Seafood Rice" data-description="Wok-fried rice with prawns, cuttlefish and vegetables">
             <div class="dish-image">
               <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85" alt="Seafood fried rice with vegetables" loading="lazy">
@@ -225,7 +219,6 @@
             </div>
           </article>
 
-          <!-- Drinks -->
           <article class="dish-card" data-category="Drinks" data-name="Fresh Lime Juice" data-description="Freshly squeezed lime with a hint of sweetness">
             <div class="dish-image">
               <img src="Lime.png">
@@ -260,7 +253,6 @@
             </div>
           </article>
 
-          <!-- Desserts -->
           <article class="dish-card" data-category="Desserts" data-name="Chocolate Cake" data-description="Rich chocolate cake with a soft centre">
             <div class="dish-image">
               <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Rich chocolate cake" loading="lazy">
@@ -308,7 +300,7 @@
 
 <footer class="site-footer" id="contact">
   <div class="container footer-main">
-    <a class="brand" href="#home">
+    <a class="brand" href="index.html">
       <span class="brand-icon">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f7c46c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
@@ -318,7 +310,7 @@
     </a>
 
     <nav class="footer-links" aria-label="Footer navigation">
-      <a href="home.html">Home</a>
+      <a href="index.html">Home</a>
       <a href="menu.html">Menu</a>
       <a href="about.html">About</a>
       <a href="reservation.html">Reservations</a>
